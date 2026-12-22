@@ -1,1 +1,102 @@
+.icon-pick-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
 
+/* Placeholder preview box (hidden input inside the button label) */
+.icon-preview-box {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  background-color: var(--card-2);
+  border: 2px solid var(--border-strong);
+  overflow: hidden;
+  flex: 0 0 auto;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%236f6f77' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='18' height='18' rx='4'/%3E%3Ccircle cx='8.5' cy='8.5' r='1.5'/%3E%3Cpath d='M21 15l-5-5L5 21'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 34px;
+  background-blend-mode: normal;
+  position: relative;
+}
+
+.icon-preview-box.has-image {
+  background-size: cover;
+  background-position: center;
+  background-image: var(--icon-preview, none);
+}
+
+/* "Pick from Gallery" button with hidden file input */
+.icon-pick-row .btn-secondary {
+  width: auto;
+  position: relative;
+  overflow: hidden;
+  margin-left: auto;
+}
+.icon-pick-row .btn-secondary input[type="file"] {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  padding: 0;
+  display: block;
+  font-size: 0;
+}
+
+/* Cropper */
+.cropper-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.cropper-wrap:empty { display: none; }
+
+.crop-canvas {
+  width: 300px;
+  height: 300px;
+  max-width: 100%;
+  border-radius: 20px;
+  background: var(--card-2);
+  border: 2px solid var(--border-strong);
+  cursor: grab;
+  touch-action: none;
+  display: block;
+  box-shadow: 0 0 0 1px rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.45);
+}
+.crop-canvas:active { cursor: grabbing; }
+
+.crop-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+.crop-controls input[type="range"] {
+  flex: 1;
+  min-width: 120px;
+}
+.crop-controls .btn {
+  width: auto;
+  padding: 10px 16px;
+  font-size: 14px;
+}
+
+/* Splash preview image */
+.splash-preview-img {
+  max-width: 140px;
+  max-height: 140px;
+  object-fit: contain;
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  display: block;
+  margin: 0 auto;
+}

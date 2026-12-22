@@ -1,0 +1,30 @@
+{
+  "shellVersion": "1.0.0",
+  "builtAt": "2025-12-23",
+  "defaultPackage": "com.webapp.shell",
+  "defaultAppName": "WebApp",
+  "minSdk": 24,
+  "targetSdk": 36,
+  "defaultStartFile": "index.html",
+  "configPath": "assets/shell_config.json",
+  "assetsDir": "assets/www",
+  "splashLogoPath": "assets/splash_logo.png",
+  "splashLogoMaxBytes": 524288,
+  "iconPaths": {
+    "mdpi": "res/mipmap-mdpi/ic_launcher.png",
+    "hdpi": "res/mipmap-hdpi/ic_launcher.png",
+    "xhdpi": "res/mipmap-xhdpi/ic_launcher.png",
+    "xxhdpi": "res/mipmap-xxhdpi/ic_launcher.png",
+    "xxxhdpi": "res/mipmap-xxxhdpi/ic_launcher.png"
+  },
+  "iconSizes": { "mdpi": 48, "hdpi": 72, "xhdpi": 96, "xxhdpi": 144, "xxxhdpi": 192 },
+  "roundIconVariant": "ic_launcher_round.png",
+  "manifestPath": "AndroidManifest.xml",
+  "arscPath": "resources.arsc",
+  "dexPath": "classes.dex",
+  "metaInfPrefix": "META-INF/",
+  "defaultAuthority": "com.webapp.shell.fileprovider",
+  "authorityPlaceholder": "${applicationId}.fileprovider",
+  "defaultDynamicReceiverPermission": "com.webapp.shell.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+  "storedEntries": ["resources.arsc"]
+}

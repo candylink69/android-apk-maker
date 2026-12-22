@@ -1,1 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Android-APK Maker — Build Android APKs from HTML, websites or PDFs, entirely in your browser." />
+  <title>Android-APK Maker</title>
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/wizard.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/permissions.css" />
+  <link rel="stylesheet" href="./css/cropper.css" />
+  <link rel="stylesheet" href="./css/preview.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-topbar">
+      <img src="./assets/logo.svg" alt="Android-APK Maker" class="app-logo" />
+      <span class="app-tagline">HTML → APK</span>
+    </header>
+    <main id="wizard-root" class="wizard-root"></main>
+  </div>
 
+  <noscript>
+    <div class="noscript-warning">
+      JavaScript चालू करें — Android-APK Maker पूरी तरह ब्राउज़र में चलता है।
+    </div>
+  </noscript>
+
+  <!-- fflate UMD build sets window.fflate -->
+  <script src="./libs/fflate.min.js"></script>
+
+  <script type="module">
+    import { initStepManager } from './js/core/step-manager.js';
+    import { loadDraft } from './js/core/storage.js';
+
+    try {
+      loadDraft();
+    } catch (e) {
+      console.warn('Draft load failed:', e);
+    }
+
+    initStepManager(document.getElementById('wizard-root'));
+  </script>
+</body>
+</html>

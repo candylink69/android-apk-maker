@@ -1,0 +1,17 @@
+{
+  "note": "SVG sources. Render to 192×192 PNG in canvas before cropping.",
+  "icons": [
+    { "id": "web", "name": "Web", "bg": "#2196F3",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#2196F3'/><text x='96' y='128' font-size='96' text-anchor='middle' font-family='Arial' font-weight='bold' fill='white'>W</text></svg>" },
+    { "id": "globe", "name": "Globe", "bg": "#009688",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#009688'/><circle cx='96' cy='96' r='60' fill='none' stroke='white' stroke-width='8'/><ellipse cx='96' cy='96' rx='28' ry='60' fill='none' stroke='white' stroke-width='6'/><line x1='36' y1='96' x2='156' y2='96' stroke='white' stroke-width='6'/></svg>" },
+    { "id": "rocket", "name": "Rocket", "bg": "#7C4DFF",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#7C4DFF'/><text x='96' y='128' font-size='96' text-anchor='middle' fill='white'>🚀</text></svg>" },
+    { "id": "star", "name": "Star", "bg": "#FF9800",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#FF9800'/><polygon points='96,32 116,76 164,84 128,118 138,166 96,142 54,166 64,118 28,84 76,76' fill='white'/></svg>" },
+    { "id": "code", "name": "Code", "bg": "#455A64",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#455A64'/><text x='96' y='124' font-size='72' text-anchor='middle' font-family='monospace' fill='white'>&lt;/&gt;</text></svg>" },
+    { "id": "app", "name": "App", "bg": "#1976D2",
+      "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' fill='#1976D2'/><text x='96' y='128' font-size='96' text-anchor='middle' font-family='Arial' font-weight='bold' fill='white'>A</text></svg>" }
+  ]
+}

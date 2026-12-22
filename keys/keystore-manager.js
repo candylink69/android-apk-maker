@@ -1,4 +1,4 @@
-import { generateRsaKeyPair, exportKeyPair, importKeyPair } from '../signing/crypto-utils.js';
+import { generateRsaKeyPair, exportKeyPair, importKeyPair } from '../js/signing/crypto-utils.js';
 
 const STORAGE_KEY = 'android-apk-maker:keystore:v1';
 
